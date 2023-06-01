@@ -1,0 +1,1 @@
+06-01-2023 Kawakami 日報URL： https://github.com/I-BIS-company/training-daily-report/wiki/06-01-2023-Kawakami
