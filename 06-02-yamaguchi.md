@@ -39,9 +39,9 @@ console.log(message1);
 - lengthとは、配列や文字列などのオブジェクトに存在するプロパティで、このプロパティは、オブジェクトの要素の数や文字列の文字数を表している
 - for文は特定の回数や範囲の繰り返し処理や、リストやオブジェクトの要素を反復処理する際に便利な制御構造のこと
 - そのfor文を簡潔に書くことができるのが、mapメソッド
-- `const nameArr = ["田中","山田","あいすけ"];
-   for (let index = 0; index < nameArr.length; index++) {
-     console.log(nameArr[index]);
+- `const nameArr = ["田中","山田","あいすけ"];  
+   for (let index = 0; index < nameArr.length; index++) {. 
+     console.log(nameArr[index]);  
    }`と
 - nameArr.map((name)=> console.log(name));のコンソール結果は一緒になる
 - filterとはある条件に対して一致するものだけを取り出す処理に使用できる
