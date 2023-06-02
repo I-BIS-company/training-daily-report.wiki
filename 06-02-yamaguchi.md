@@ -19,7 +19,7 @@ javaScriptでどの様に書けば動くのかアウトプットする<br>
 - 本日中にタスクを終了させる
 
 - 分割代入=>定義した名前を簡潔に記入できる手法=>"const { name, age } = myProfile;"を書くことによって簡素化できる
-例）`const myProfile = {　　　　name: "あいすけ",<br>
+例）`const myProfile = {　　　　name: "あいすけ",　　　　　　　　　　　　　　　　　　　
 age: 28,<br>
 };<br>
 const message1 = 名前は${myProfile.name}です。年齢は${myProfile.age}歳です。;<br>
