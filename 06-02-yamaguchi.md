@@ -12,18 +12,18 @@ javaScriptでどの様に書けば動くのかアウトプットする<br>
 - セクション4(21)〜セクション5（33）まで
 
 
-# 振り返り
+# 振り返り・アウトプット
 - セクション４の内容に関して、前提知識がないので１単語ごとに検索をかけたため、時間がかかった
 - for文やsayhello関数など授業外の知識も得ることができた
 - notionの使い方を理解したため、リファレンス帳を作成し、そこに気づいたことやまた見直したいことを記入していく習慣をつけていきたい
 - 本日中にタスクを終了させる
 
-## アウトプット
 - 分割代入=>定義した名前を簡潔に記入できる手法=>"const { name, age } = myProfile;"を書くことによって簡素化できる
-例）`const myProfile = {　　　　name: "あいすけ",
-age: 28,
-};
-const message1 = 名前は${myProfile.name}です。年齢は${myProfile.age}歳です。;console.log(message1);`
+例）`const myProfile = {　　　　name: "あいすけ",<br>
+age: 28,<br>
+};<br>
+const message1 = 名前は${myProfile.name}です。年齢は${myProfile.age}歳です。;<br>
+console.log(message1);`
 
 const { name, age } = myProfile;
 const message1 = `名前は${name}です。年齢は${age}歳です。`;
