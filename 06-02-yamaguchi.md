@@ -20,7 +20,7 @@
 
 ## アウトプット
 - 分割代入=>定義した名前を簡潔に記入できる手法=>"const { name, age } = myProfile;"を書くことによって簡素化できる
-例）`const myProfile = {
+例）`const myProfile = {　　
 name: "あいすけ",
 age: 28,
 };
