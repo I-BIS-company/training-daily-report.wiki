@@ -40,7 +40,7 @@ console.log(message1);
 - for文は特定の回数や範囲の繰り返し処理や、リストやオブジェクトの要素を反復処理する際に便利な制御構造のこと
 - そのfor文を簡潔に書くことができるのが、mapメソッド
 - `const nameArr = ["田中","山田","あいすけ"];  
-   for (let index = 0; index < nameArr.length; index++) {. 
+   for (let index = 0; index < nameArr.length; index++) {  
      console.log(nameArr[index]);  
    }`と
 - nameArr.map((name)=> console.log(name));のコンソール結果は一緒になる
