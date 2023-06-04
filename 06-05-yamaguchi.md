@@ -23,6 +23,29 @@
 * しかし、無理やり括ったdivタグは、無駄にレンダリングされてしまうので、エラーを回避するためには`<React.Fragment>`に変更する※**現在は`<>`これだけでfragmentを表現できる**
 * レンダリングとは、もとになる情報を整形して表示するイメーじ
 * 各コンポーネント毎にデータを分けてコンパイルするFLOW> 新規jsに要素を追加> 最下部に`export default App;`追記> index．jsに`import App from "./App";`
+* コンポーネントをわかりやすくするため、拡張子は`.jsx`を使用する※アイコンがリアクト使用に変更されてわかりやすいから
+* **コンポーネント名は必ず大文字（パスカルケース）**　例）App SomeComponentなど
+* jsの中でオブジェクト使用するときは、文字列として記入する必要ある`''` 動画４５の２：２０〜
+`const App = () => {
+  const onClickButton = () => alert();
+  const contentStyle = {
+    color: 'blue',
+    fontSize:'18px'
+  };
+  return (
+    <>
+      <h1 style={{color:'red' }}>こんにちは！</h1>
+      <p style={contentStyle}>お元気ですか？</p>
+      <button onClick={onClickButton}>ボタン</button>
+    </>
+  );
+};`
+
+export default App;
+
+
+export default App;
+
 
 * addEventListener( イベント, 関数, false )　よく出るイベント↓
 <img width="732" alt="スクリーンショット 2023-06-02 22 25 36" src="https://github.com/I-BIS-company/training-daily-report/assets/133887892/586ff5d0-73ea-40e0-b71e-c6eb88f775d5">
