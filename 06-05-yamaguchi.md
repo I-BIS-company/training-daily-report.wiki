@@ -9,6 +9,20 @@
 * liタグの中身に要素（テキスト）を格納していきたい場合は、「li.innerText」を使用する
 * divの配下に要素を配置したいときはappendChild
 * 親要素を取得したいときは「.parentNode」
+* "innerText"と"textContent"の違いは前者は、「人間が読める」要素のみを示し、後者は、<script> と <style>要素を含む、すべての要素の中身を取得する部分
+* 素のjsでTODOリストを作成する場合、まずはIDを付与して、htmlに目印をつける。要素の子要素や親要素、中のテキストを書き換えていく仕組み。（DOMの操作が難しい）
+
+* ここからReact
+* Reactのコンポーネントを使用する場合、”import React from 'react';”を一行目に追加　※jsxだけを使用する場合はRaactのimportは要らない
+* index.jsでは、HTMLにコンポーネントを反映させないといけないから、ReactDomをインポートする
+* DOM(Document Object Model)とは、HTMLやXML文書を扱うためのプログラミングインターフェース。階層構造になっている。
+* reactでは関数を使って、コンポーネントを表現していく
+* render関数を使用すると画面に反映させることができる
+* jsx記法とは、ReactでHTMLを書くための構文である
+* jsx記法では、returnするhtmlの要素は１つのタグで括らないといけない（h１、pとか、２つの要素はdivで括ってあげるとエラー解消される）
+* しかし、無理やり括ったdivタグは、無駄にレンダリングされてしまうので、エラーを回避するためには`<React.Fragment>`に変更する※**現在は`<>`これだけでfragmentを表現できる**
+* レンダリングとは、もとになる情報を整形して表示するイメーじ
+* 各コンポーネント毎にデータを分けてコンパイルするFLOW> 新規jsに要素を追加> 最下部に`export default App;`追記> index．jsに`import App from "./App";`
 
 * addEventListener( イベント, 関数, false )　よく出るイベント↓
 <img width="732" alt="スクリーンショット 2023-06-02 22 25 36" src="https://github.com/I-BIS-company/training-daily-report/assets/133887892/586ff5d0-73ea-40e0-b71e-c6eb88f775d5">
