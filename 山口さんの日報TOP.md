@@ -2,3 +2,4 @@
 
 - [0601](https://github.com/I-BIS-company/training-daily-report/wiki/06-01-yamaguchi)
 - [0602](https://github.com/I-BIS-company/training-daily-report/wiki/06-02-yamaguchi)
+- [0605](https://github.com/I-BIS-company/training-daily-report/wiki/06-05-yamaguchi)
