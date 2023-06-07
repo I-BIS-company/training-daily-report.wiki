@@ -1,8 +1,9 @@
 # 今日の予定
-
+- セクション5(24)〜セクション10まで
 # やったこと
+codesandbox/URL
 セクション５：https://codesandbox.io/s/inspiring-booth-qnrtn3?file=/src/Page404.jsx
-セクション６：
+セクション６：https://codesandbox.io/s/elastic-joliot-6gizoj?file=/public/index.html
 
 
 # 振り返り・アウトプット
@@ -15,10 +16,5 @@
 - 配列を１００件並べるときは、 `const arr = [...Array(100).keys()];`
 - hookの`useHistory`を使用すると、リンクを使用せずに画面遷移できる。※history定数を指定する必要あり
 - その際、pushメソッドを使用すると下層ページへ飛べて、そこから親コンポに戻る場合はgoBackメソッドを使う（セクション５の２７）
-- カードやボタンを生成する際、枠とパーツという概念で考え
-`export const Card = (props) => {
-  const { children } = props;
-  return(
-    <div></div>
-  )
-}`
+- カードやボタンを生成する際、枠とパーツという概念で考え、パーツはチルドでコンポーネント化し、その枠に代入すれば汎用性が高くなる（セクション６　３３　９：00〜）
+- `export const Card = (props) => {const { children } = props; return( <div></div>)}`
