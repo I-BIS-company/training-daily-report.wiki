@@ -1,12 +1,18 @@
 # 今日の予定
 - セクション5(24)〜セクション10まで
+
 # やったこと
 codesandbox/URL
-セクション５：https://codesandbox.io/s/inspiring-booth-qnrtn3?file=/src/Page404.jsx
-セクション６：https://codesandbox.io/s/elastic-joliot-6gizoj?file=/public/index.html
+- セクション５：https://codesandbox.io/s/inspiring-booth-qnrtn3?file=/src/Page404.jsx
+- セクション６：https://codesandbox.io/s/elastic-joliot-6gizoj?file=/public/index.html
+
+セクション５（２４）〜セクション６（３３）まで
 
 
 # 振り返り・アウトプット
+- react開発の流れが少しずつ理解できてきた
+- コンポーネント化するということは、運用していく中で、相手が見やすく尚且つ効率的に制作していくために必須のスキルであると実感した
+
 - ルーティングの設定やパスのマッチング、対応するコンポーネントの表示などを行う
 - `key={}`は、Reactが要素を正しく追跡し、効率的に更新することができる
 - urlパラメーターでパスを書くときは`/:（任意）`<=コロンを書くのを忘れない
