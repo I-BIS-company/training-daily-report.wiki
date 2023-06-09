@@ -5,6 +5,8 @@
 セクション２まで
 
 # やったこと
+- セクション12 64~79
+
 codesandbox/URL
 * セクション１１ https://codesandbox.io/s/hopeful-leavitt-fzhej5?file=/src/index.tsx
 * セクション１２　https://codesandbox.io/s/magical-pond-spntgx?file=/public/index.html
