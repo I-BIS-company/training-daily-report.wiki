@@ -1,12 +1,13 @@
 # 今日の予定
-モダンjavascriptの基礎から始める挫折しないためのreact入門
+- モダンjavascriptの基礎から始める挫折しないためのreact入門
 セクション12
-[Dicroedクローン開発]
+- [Dicroedクローン開発]
 セクション２まで
 
 # やったこと
 codesandbox/URL
 * セクション１１ https://codesandbox.io/s/hopeful-leavitt-fzhej5?file=/src/index.tsx
+* セクション１２　https://codesandbox.io/s/magical-pond-spntgx?file=/public/index.html
 
 # 振り返り・アウトプット
 - `props: Pick<TodoType, "userId" | "title" | "completed">`> Pickを使用すると、型から要素を抽出した形で取得する
