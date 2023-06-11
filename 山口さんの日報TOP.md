@@ -7,3 +7,4 @@
 - [0607](https://github.com/I-BIS-company/training-daily-report/wiki/06-07-yamaguchi)
 - [0608](https://github.com/I-BIS-company/training-daily-report/wiki/06-08-yamaguchi)
 - [0609](https://github.com/I-BIS-company/training-daily-report/wiki/06-09-yamaguchi)
+- [0610/11](https://github.com/I-BIS-company/training-daily-report/wiki/06-10-11-yamaguchi)
