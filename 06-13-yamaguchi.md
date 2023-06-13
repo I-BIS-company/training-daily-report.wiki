@@ -16,4 +16,5 @@
 - 第二引数に変数を入れると、その変数が更新されるたびに、エフェクトの中身が発火するという仕組み
 - Reduxのメリットはstoreのどの情報もすぐに取り出せるということ
 - `<span>{user?.uid.substring(0, 4)}</span>`のsubstringとは長すぎるuidの前４字だけを表示するメソッド
+- useAppSelecterはReduxストアから状態を選択するために使用されるフック（Hook）
 - 分割代入のメリット`const { id, channel } = props;`とすることで`props.id`、`props.channel`など欲しいデータだけを抽出して取り出せる
