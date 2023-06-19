@@ -14,3 +14,4 @@
 - [0615](https://github.com/I-BIS-company/training-daily-report/wiki/06-15-yamaguchi)
 - [0616](https://github.com/I-BIS-company/training-daily-report/wiki/06-16-yamaguchi)
 - [0617](https://github.com/I-BIS-company/training-daily-report/wiki/06-17-yamaguchi)
+- [0619](https://github.com/I-BIS-company/training-daily-report/wiki/06-19-yamaguchi)
