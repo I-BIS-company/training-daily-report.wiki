@@ -16,3 +16,4 @@
 - JavaScriptでは引数に関数を渡すことができ、引数に渡される関数をコールバック関数という
 - コールバック関数のフロー
 - <img width="753" alt="スクリーンショット 2023-06-18 15 39 25" src="https://github.com/I-BIS-company/training-daily-report/assets/133887892/31800f53-712c-420e-924c-a0cc9b189eac">
+- 関数を呼び出すときは`関数名＋（）`、関数を渡すときは`関数名＋（）`
