@@ -15,6 +15,8 @@
 * [06-20-2023](https://github.com/I-BIS-company/training-daily-report/wiki/06-20-2023-Kawakami)
 * [06-21-2023](https://github.com/I-BIS-company/training-daily-report/wiki/06-21-2023-Kawakami)
 * [06-22-2023](https://github.com/I-BIS-company/training-daily-report/wiki/06-22-2023-Kawakami)
+* [06-23-2023](https://github.com/I-BIS-company/training-daily-report/wiki/06-23-2023-Kawakami)
+
 ***
 Udemy: React初級のCodesandbox:
 * [JS5 Writing Rules (Section 4)](https://codesandbox.io/s/js5-characteristics-writing-rules-x6nbzm)
