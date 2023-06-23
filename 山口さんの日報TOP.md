@@ -18,3 +18,4 @@
 - [0620](https://github.com/I-BIS-company/training-daily-report/wiki/06-20-yamaguchi)
 - [0621](https://github.com/I-BIS-company/training-daily-report/wiki/06-21-yamaguchi)
 - [0622](https://github.com/I-BIS-company/training-daily-report/wiki/06-22-yamaguchi)
+- [0623](https://github.com/I-BIS-company/training-daily-report/wiki/06-23-yamaguchi)
