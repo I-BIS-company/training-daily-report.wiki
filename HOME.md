@@ -8,6 +8,9 @@
 ## 基本設計フェース
 [基本設計書一覧](https://github.com/I-BIS-company/training-daily-report/wiki/%E5%9F%BA%E6%9C%AC%E8%A8%AD%E8%A8%88%E6%9B%B8)
 
+## 詳細設計フェース
+[詳細設計一覧](https://github.com/I-BIS-company/training-daily-report/wiki/%E8%A9%B3%E7%B4%B0%E8%A8%AD%E8%A8%88%E6%9B%B8)
+
 ## 日報フォーマット
 
 ### 今日の予定
