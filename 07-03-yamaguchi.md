@@ -3,6 +3,7 @@
 - issueの作成
 
 # やったこと
+- master branchのプロテクト
 - issueの作成
 
 # 振り返り・アウトプット
