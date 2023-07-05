@@ -26,3 +26,4 @@
 - [0630](https://github.com/I-BIS-company/training-daily-report/wiki/06-30-yamaguchi)
 - [0703](https://github.com/I-BIS-company/training-daily-report/wiki/07-03-yamaguchi)
 - [0704](https://github.com/I-BIS-company/training-daily-report/wiki/07-04-yamaguchi)
+- [0705](https://github.com/I-BIS-company/training-daily-report/wiki/07-05-yamaguchi)
