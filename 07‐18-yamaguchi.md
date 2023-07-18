@@ -23,7 +23,7 @@ childrenの要素に入るものは、maintamplateの中の要素のような、
 
 - 質問
 要素をコンポーネント化する基準やコツについて
-`<Flex justifyContent="center" alignItems="center" flexWrap="wrap">
+```<Flex justifyContent="center" alignItems="center" flexWrap="wrap">
         <Box
           mx="auto"
           h="auto"
@@ -51,4 +51,4 @@ childrenの要素に入るものは、maintamplateの中の要素のような、
               />
             </Flex>
           </Box>
-        </Box>`
+        </Box>```
