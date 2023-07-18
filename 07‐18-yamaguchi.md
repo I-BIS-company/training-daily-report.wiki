@@ -51,4 +51,5 @@ childrenの要素に入るものは、maintamplateの中の要素のような、
               />
             </Flex>
           </Box>
-        </Box>```
+        </Box>
+```
