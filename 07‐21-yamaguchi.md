@@ -23,5 +23,6 @@
 const b = -2;
 
 console.log(!(a > 0 || b > 0));
-// Expected output: false```
+// Expected output: false
+```
 でfalseとなることか、解が反対のものになる。表示非表示を切り替える時とかに使える
