@@ -18,8 +18,10 @@
 ## 振り返り・アウトプット：
 - environment（インバイラメント）の略で環境変数のことを指す
 - ```## Env.env*```と　gitignoreに設定することでそのチーム内で秘匿情報を保持して開発を進めることができる
-- 論理否定では、```const a = 3;
+- 論理否定では、
+```const a = 3;
 const b = -2;
 
 console.log(!(a > 0 || b > 0));
-// Expected output: false```でfalseとなることか、解が反対のものになる。表示非表示を切り替える時とかに使える
+// Expected output: false```
+でfalseとなることか、解が反対のものになる。表示非表示を切り替える時とかに使える
