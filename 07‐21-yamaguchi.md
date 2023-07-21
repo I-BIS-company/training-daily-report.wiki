@@ -26,3 +26,24 @@ console.log(!(a > 0 || b > 0));
 // Expected output: false
 ```
 でfalseとなることか、解が反対のものになる。表示非表示を切り替える時とかに使える
+
+## 質問
+- closeしたブランチはローカルで削除していますか？
+
+- 検索のコツについて教えて欲しいです。
+
+例）今日テストで川上さんと私のコードを比較している時にインポートの部分で疑問がありました。
+下記の状態の時、どちらのインポートでもエラーはありませんでしたが、記入の違いに違和感があり、このせいで登録がDBにできないのではないかと感じました。
+
+```
+川上さんのインポート
+`import { addDoc, collection } from "@firebase/firestore";　"firebase/firestore"`
+
+山口のインポート
+`import { collection, doc, setDoc, getDoc } from "firebase/firestore";`
+```
+
+これをgoogle検索で調べたい時、
+私は「firebase @ 使い方」「@firebase/firestore"　"firebase/firestore"　違い」やfirebaseのドキュメントを見る
+などの方法を取りましたが、欲しい結果に辿り着きませんでした。
+内田さんならどのように検索して行きますか？
