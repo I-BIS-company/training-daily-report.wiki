@@ -38,3 +38,4 @@
 - [0719](https://github.com/I-BIS-company/training-daily-report/wiki/07%E2%80%9019-yamaguchi)
 - [0720](https://github.com/I-BIS-company/training-daily-report/wiki/07%E2%80%9020-yamaguchi)
 - [0721](https://github.com/I-BIS-company/training-daily-report/wiki/07%E2%80%9021-yamaguchi)
+- [0724](https://github.com/I-BIS-company/training-daily-report/wiki/07%E2%80%9024-yamaguchi)
