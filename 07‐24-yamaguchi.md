@@ -25,7 +25,7 @@
 
 
 ## 質問
-- 
+- stringで型を設定したいが、エラーが出てしまう、対処法を知りたいです
 ```import { Box, Select } from "@chakra-ui/react";
 import { FC, useState } from "react";
 
@@ -52,7 +52,7 @@ export const DateSearchSelect: FC = () => {
   );
 };
 ```
-stringで型を設定したいが、エラーが出てしまう、対処法を知りたいです
+
 
 - 同期処理、非同期処理の使い分け
 上記の時、asyncとawaitを使用しないとどれくらいの差が発生するのか
