@@ -19,4 +19,11 @@
 - 自分が死なれければならないタスクから逆算して、作業を始められるようにしていきたい
 
 ## 質問
-- userのログイン情報をグローバルで管理する場合、useContextを使用して管理するのでしょうか？
+- userのログイン情報をグローバルで管理する場合、Contextを使用して管理すれば良いですか？
+それとも、再度コンポーネントに下記コードを記入して、その場で管理すれば良いですか？
+```    if (auth.currentUser) {
+      const { uid } = auth.currentUser;
+      const userDocRef = doc(collection(db, "users"), uid);
+      const docSnapshot = await getDoc(userDocRef);
+      console.log(docSnapshot.exists());
+      const isRegistered = docSnapshot.exists();```
