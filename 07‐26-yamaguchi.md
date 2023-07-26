@@ -26,4 +26,4 @@
       const userDocRef = doc(collection(db, "users"), uid);
       const docSnapshot = await getDoc(userDocRef);
       console.log(docSnapshot.exists());
-      const isRegistered = docSnapshot.exists();```
+```
