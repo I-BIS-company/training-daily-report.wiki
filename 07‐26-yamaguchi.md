@@ -27,3 +27,5 @@
       const docSnapshot = await getDoc(userDocRef);
       console.log(docSnapshot.exists());
 ```
+- ログ画面->工数登録画面に画面遷移するときログイン情報がリセットされる
+どのように管理すべきですか？
