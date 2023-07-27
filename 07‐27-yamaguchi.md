@@ -21,13 +21,14 @@ udemyの動画だけでなく、たまには視野を広げて新しいやり方
 https://youtu.be/-jx9PykKpYo
 
 ## 質問
-- userのログイン情報をグローバルで管理する場合、Contextを使用して管理すれば良いですか？
-それとも、再度コンポーネントに下記コードを記入して、その場で管理すれば良いですか？
-```    if (auth.currentUser) {
-      const { uid } = auth.currentUser;
-      const userDocRef = doc(collection(db, "users"), uid);
-      const docSnapshot = await getDoc(userDocRef);
-      console.log(docSnapshot.exists());
+- じゃけえさんの動画を見ると、`creatContext<>`の型定義の部分で自作のuser情報の型定義をしたコンポーネントをインポートしていました。
+今回のアプリでは、私はまだその部分を作成できていませんが、ログイン機能を管理するにはまずはその部分が必要ですか？
+また、作成するのであれば下記のような記入の仕様でしょうか？
+udemy: 2:30~の部分が理解できない
+
+```   
+const data = {
+    uid: string,
+    displayName: string,
+   };
 ```
-- ログ画面->工数登録画面に画面遷移するときログイン情報がリセットされる
-どのように管理すべきですか？
