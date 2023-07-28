@@ -27,4 +27,27 @@
 https://mixi-developers.mixi.co.jp/23-technical-training-20a6f610140c
 
 ## 質問
-- 
+- 明確な解決策が見つからなかったため、valueにどのような形で配置すればいいのか知りたいです
+
+```
+import { ReactNode, createContext, useState } from "react";
+
+type LoginUserContextType = {
+  uid: string | null;
+  name: string | null;
+};
+
+export const LoginUserContext = createContext<LoginUserContextType | null>(
+  {} as LoginUserContextType
+);
+
+export const LoginUserProvider = (props: { children: ReactNode }) => {
+  const { children } = props;
+
+  return (
+    <LoginUserContext.Provider value={{ id, name }}>
+      {children}
+    </LoginUserContext.Provider>
+  );
+};
+```
