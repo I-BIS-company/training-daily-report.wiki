@@ -43,6 +43,7 @@
 * [07-31-2023](https://github.com/I-BIS-company/training-daily-report/wiki/07%E2%80%9031%E2%80%902023-Kawakami)
 * [08-01-2023](https://github.com/I-BIS-company/training-daily-report/wiki/08%E2%80%9001%E2%80%902023-Kawakami)
 * [08-02-2023](https://github.com/I-BIS-company/training-daily-report/wiki/08%E2%80%9002%E2%80%902023-Kawakami)
+* [08-03-2023](https://github.com/I-BIS-company/training-daily-report/wiki/08%E2%80%9003%E2%80%902023-Kawakami)
 
 ***
 Udemy: React初級のCodesandbox:
